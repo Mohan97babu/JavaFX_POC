@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.studentsys.studentsystempoc.dashboard.DashboardController">
+
+    <!-- Left Sidebar -->
+    <left>
+        <VBox spacing="10" style="-fx-padding: 20;">
+            <Button text="Student Form" onAction="#goStudent"/>
+            <Button text="Reports" onAction="#goReports"/>
+            <Button text="Logout" onAction="#logout" />
+        </VBox>
+    </left>
+
+    <!-- Main content -->
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+            <!-- Horizontal Notifications -->
+            <ListView fx:id="notficationList" orientation="HORIZONTAL"/>
+
+            <!-- Other Content Area -->
+            <StackPane fx:id="contentArea" style="-fx-background-color: #f0f0f0; -fx-padding: 10;">
+                <!-- Place your dynamic content here -->
+            </StackPane>
+        </VBox>
+    </center>
+
+</BorderPane>
